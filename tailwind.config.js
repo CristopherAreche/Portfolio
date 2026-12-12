@@ -16,15 +16,15 @@ module.exports = {
         laptop: "1440px",
       },
       fontFamily: {
-        "main-font": ["var(--font-main)", "sans-serif"],
+        "main-font": ["var(--font-main)", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
       },
       colors: {
-        dark_mode_text: "#e5eef8",
-        green_text: "#16a34a",
-        grey_text: "#0f172a",
-        dark_bg: "#020617",
-        light_text: "#f8fafc",
-        light_bg: "#f8fafc",
+        dark_mode_text: "#F5F5F7",
+        green_text: "#10B981",
+        grey_text: "#0F172A",
+        dark_bg: "#050507",
+        light_text: "#F5F5F7",
+        light_bg: "#F5F5F7",
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

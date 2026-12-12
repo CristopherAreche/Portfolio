@@ -11,6 +11,16 @@ const nextConfig = {
           },
         ],
       },
+      {
+        source: "/assets/CV.pdf",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=0, must-revalidate" },
+          {
+            key: "Content-Disposition",
+            value: 'inline; filename="Cristopher-Areche-Resume-EN.pdf"',
+          },
+        ],
+      },
     ];
   },
 };

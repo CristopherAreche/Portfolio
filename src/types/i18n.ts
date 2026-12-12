@@ -12,12 +12,15 @@ export interface UiTranslations {
     skipToContent: string;
   };
   navbar: {
-    index: string;
-    projects: string;
+    about: string;
+    experience: string;
+    project: string;
+    contact: string;
     languageLabel: string;
     languageToggleLabel: string;
     english: string;
     spanish: string;
+    menuLabel: string;
   };
   hero: {
     sectionLabel: string;
@@ -27,9 +30,6 @@ export interface UiTranslations {
     specialty: string;
     descriptionFirst: string;
     descriptionSecond: string;
-    frontend: string;
-    backend: string;
-    tools: string;
     resume: string;
     viewWork: string;
     contact: string;
@@ -41,7 +41,22 @@ export interface UiTranslations {
     copyErrorToast: string;
     linkedinAria: string;
     githubAria: string;
-    professionalProfile: string;
+    globeCaption: string;
+    globeMetricExperience: string;
+    globeMetricDomain: string;
+    globeMetricComponents: string;
+    globeAriaLabel: string;
+  };
+  capabilities: {
+    sectionLabel: string;
+    heading: string;
+    subheading: string;
+    frontendTitle: string;
+    frontendDesc: string;
+    backendTitle: string;
+    backendDesc: string;
+    deliveryTitle: string;
+    deliveryDesc: string;
   };
   experience: {
     sectionLabel: string;
@@ -52,21 +67,25 @@ export interface UiTranslations {
   };
   projects: {
     sectionLabel: string;
+    eyebrow: string;
     heading: string;
     introduction: string;
-    featuredHeading: string;
-    featuredIntro: string;
-    viewAll: string;
     contribution: string;
     stack: string;
     independent: string;
     previewAria: (name: string) => string;
-    projectAria: (name: string) => string;
     sourceCode: string;
     sourceCodeAria: (name: string) => string;
     visitWebsite: string;
     visitWebsiteAria: (name: string) => string;
-    inProgress: string;
+  };
+  contactFooter: {
+    sectionLabel: string;
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    emailCta: string;
+    copyright: string;
   };
   errorBoundary: {
     title: string;

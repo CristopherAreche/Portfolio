@@ -1,15 +1,5 @@
-import DeferredParticlesBackground from "@/components/DeferredParticlesBackground";
-import Hero from "@/components/Hero";
-import Experience from "@/components/Experience";
-import FeaturedProjects from "@/components/FeaturedProjects";
+import Portfolio from "@/components/Portfolio";
 
 export default function Home() {
-  return (
-    <div className="flex w-full flex-col items-center">
-      <DeferredParticlesBackground />
-      <Hero />
-      <Experience />
-      <FeaturedProjects />
-    </div>
-  );
+  return <Portfolio />;
 }

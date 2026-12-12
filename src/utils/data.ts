@@ -171,12 +171,12 @@ export const projects: Project[] = [
     descriptionEs:
       "Aplicación de fitness que convierte las preferencias de entrenamiento en planes generados con IA.",
     contributions: [
-      "Built the onboarding flow for goals, experience, equipment, and training availability.",
-      "Connected onboarding data to AI plan generation and presented the resulting workout sessions.",
+      "I collect goals, experience, equipment and available days in a guided form. The API uses those constraints to generate a plan and returns sessions the user can follow.",
+      "I kept the public demo separate from saved workouts. A fixed week and local React state let visitors try the tracker without signing up, storing personal data or calling the AI service.",
     ],
     contributionsEs: [
-      "Desarrollé el flujo inicial para definir objetivos, experiencia, equipo y disponibilidad.",
-      "Conecté esos datos con la generación de planes con IA y la presentación de las sesiones.",
+      "Diseñé un formulario guiado para recoger objetivos, experiencia, equipo y días disponibles. La API usa esos datos para generar un plan y devuelve las sesiones que el usuario puede seguir.",
+      "Separé la demo pública de los planes guardados. Con una semana de ejemplo y el estado local de React, cualquiera puede probar el seguimiento sin crear una cuenta, guardar datos personales ni llamar al servicio de IA.",
     ],
     deployment: {
       status: "live",
